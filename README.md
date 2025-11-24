@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # Romantic Birthday Greeting Page
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+# hbd-react-app
+>>>>>>> 401c717d7326201fb697438850df2fd0cacf1e30
